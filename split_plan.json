@@ -1,0 +1,25 @@
+{
+  "strategy": "GroupShuffleSplit",
+  "group_column": "customer_id",
+  "test_size": 0.25,
+  "random_state": 42,
+  "train_customers": [
+    "CUSTOMER-001",
+    "CUSTOMER-003",
+    "CUSTOMER-004",
+    "CUSTOMER-005",
+    "CUSTOMER-007",
+    "CUSTOMER-008"
+  ],
+  "test_customers": [
+    "CUSTOMER-002",
+    "CUSTOMER-006"
+  ],
+  "train_rows": 120,
+  "test_rows": 40,
+  "contract_map_fitted_on_train": {
+    "Annual": 0,
+    "Monthly": 1,
+    "Quarterly": 2
+  }
+}

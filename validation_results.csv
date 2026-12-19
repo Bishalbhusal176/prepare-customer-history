@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,0 customer_id overlap; contract encoded from train only,"overlap=False, train=120, test=40, map={'Annual': 0, 'Monthly': 1, 'Quarterly': 2}",PASS,split_plan.json & clean_customer_history.csv
+T02,Missing or empty input,Missing cells audited before encoding; -1 fallback ready,total_missing=0 across 160x8,PASS,Cell 2 isna().sum() output
+T03,Constraint violation,"tenure_months >= 0, monthly_charge > 0, tickets >= 0, churn in {0, 1}",0 constraint violations,PASS,Cell 8 assertions
